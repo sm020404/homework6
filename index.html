@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Layout - Sofia Mendoza</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="spinner">
+  <div class="loader"></div>
+</div>
+
+<header>
+  My Portfolio
+</header>
+
+<nav class="nav-bar">
+  <a href="#summary">Summary</a>
+  <a href="#education">Education</a>
+  <a href="#experience">Experience</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+  <a href="https://docs.google.com/document/d/14STMIGtObyJw1OqS8vbxHX9NTK83JT9FZh3Nr-WV450/export?format=pdf" download class="resume-btn" target="_blank">Download Resume</a>
+</nav>
+
+<main class="main-container">
+  <section id="summary">
+    <h2>Summary</h2>
+    <p>Hi! My name is Sofia Mendoza. I’m a student at Northern Arizona University double majoring in Data Science and Software Engineering with a minor in Advertising. I’m passionate about blending creativity with technical skills using data, coding, and design to solve problems and create meaningful digital experiences. I’m also deeply involved in leadership and community on campus.</p>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <table>
+      <tr>
+        <th>Institution</th>
+        <th>Degree</th>
+        <th>Duration</th>
+      </tr>
+      <tr>
+        <td>Northern Arizona University</td>
+        <td>B.S. Data Science & Software Engineering, Minor in Advertising</td>
+        <td>2022 - 2027</td>
+      </tr>
+    </table>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <table>
+      <tr>
+        <th>Organization</th>
+        <th>Position</th>
+        <th>Duration</th>
+      </tr>
+      <tr>
+        <td>Data Science Club</td>
+        <td>President</td>
+        <td>2024 – Present</td>
+      </tr>
+      <tr>
+        <td>CHAARG</td>
+        <td>Vice President of Media</td>
+        <td>2024 – 2025</td>
+      </tr>
+      <tr>
+        <td>Internship</td>
+        <td>Data Analytics / Business Intelligence / Marketing</td>
+        <td>Summer 2024 – 2025</td>
+      </tr>
+    </table>
+  </section>
+
+  <section id="skills" class="skills-grid">
+    <h2>Skills</h2>
+    <div class="grid-container">
+      <div class="grid-item highlight">Python</div>
+      <div class="grid-item">Java</div>
+      <div class="grid-item">SQL</div>
+      <div class="grid-item">HTML</div>
+      <div class="grid-item">CSS</div>
+      <div class="grid-item">JavaScript</div>
+      <div class="grid-item">R</div>
+      <div class="grid-item">Excel</div>
+      <div class="grid-item">Tableau</div>
+      <div class="grid-item">React.js</div>
+      <div class="grid-item">Express.js</div>
+      <div class="grid-item">PostgreSQL</div>
+      <div class="grid-item">Project Management</div>
+      <div class="grid-item">Leadership</div>
+      <div class="grid-item">Content Creation</div>
+    </div>
+  </section>
+
+  <section id="projects" class="projects-grid">
+    <h2>Projects</h2>
+    <div class="grid-container">
+      <div class="grid-item">
+        <h3>Timely App</h3>
+        <p>A scheduling web app that lets students import calendars, connect with classmates, and create shared schedules for collaboration.</p>
+        <figure>
+          <img src="timely.png" alt="Timely App Screenshot" style="width:100%;max-width:250px;">
+          <figcaption>Timely App Screenshot</figcaption>
+        </figure>
+      </div>
+      <div class="grid-item">
+        <h3>Virtual Pet Web App</h3>
+        <p>Built with React.js (frontend), Express.js (backend), and PostgreSQL (database). Users can adopt and care for virtual pets.</p>
+      </div>
+      <div class="grid-item highlight">
+        <h3>Data Storytelling</h3>
+        <p>Translated complex datasets (unemployment, housing, pricing trends) into insights, visuals, and presentations for a company project.</p>
+        <figure>
+          <img src="datastory.png" alt="Data Storytelling Presentation" style="width:100%;max-width:250px;">
+          <figcaption>Data Storytelling Presentation</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Information</h2>
+    <p>Email: <a href="mailto:sim89@nau.edu">sim89@nau.edu</a></p>
+    <p><a href="https://github.com/sm020404" target="_blank">GitHub</a> | <a href="https://www.linkedin.com/in/sofia-mendoza-a12063294/" target="_blank">LinkedIn</a></p>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2025 Sofia Mendoza</p>
+</footer>
+
+<script>
+  window.addEventListener("load", function() {
+    setTimeout(function() {
+      document.getElementById("spinner").style.display = "none";
+    }, 2000);
+  });
+</script>
+
+</body>
+</html>
